@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mjolnir-obfuscator"
+version = "1.0.0"
+description = "A custom Lua/Luau bytecode VM obfuscator with encryption, IR and anti-tamper checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mjolnir contributors" }]
+keywords = ["lua", "luau", "obfuscator", "bytecode", "vm", "security"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: Security",
+]
+
+[project.scripts]
+mjolnir = "mjolnir.cli:main"
+mjolnir-minify = "minification.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mjolnir*", "minification*"]
+
+[tool.setuptools.package-data]
+"mjolnir.vm" = ["runtime.lua"]

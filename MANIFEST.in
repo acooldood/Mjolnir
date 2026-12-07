@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include pyproject.toml
+recursive-include mjolnir *.lua
+recursive-include minification *.py
+recursive-include docs *.md
+recursive-include examples *.lua *.luau *.md
+recursive-include tests *.py
