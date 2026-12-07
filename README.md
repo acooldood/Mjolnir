@@ -1,3 +1,5 @@
+# LUAU MODE IS NOT COMPATIBLE RIGHT NOW!
+
 # Mjolnir
 
 **Mjolnir** is a self-contained Lua/Luau bytecode-VM obfuscator written in Python.
